@@ -1,7 +1,7 @@
 <!--
 ╔══════════════════════════════════════════════════════════════════════╗
 ║  DANIEL INNOCENT · MASKED DANIEL · MDTBMW                          ║
-║  Digital Solutions Expert · Your Vision, my Mission.                ║
+║  Web Design + Digital Solutions · Your Vision, my Mission.           ║
 ╚══════════════════════════════════════════════════════════════════════╝
 -->
 
@@ -14,12 +14,12 @@
 <br/>
 
 <!-- Big Centered MDTBMW Monospace Waving Banner (Light Yellow Theme) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:111111&height=260&text=MDTBMW&fontSize=100&fontColor=FFE873&animation=fadeIn&fontAlignY=42&fontFamily=Share+Tech+Mono&desc=Daniel+Innocent+%C2%B7+Masked+Daniel+%C2%B7+Digital+Solutions+Expert&descAlignY=62&descSize=18&descColor=FFFFFF&descAlign=50&fontAlign=50" width="100%" alt="MDTBMW — Daniel Innocent · Digital Solutions Expert"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:111111&height=260&text=MDTBMW&fontSize=100&fontColor=FFE873&animation=fadeIn&fontAlignY=42&fontFamily=Share+Tech+Mono&desc=Daniel+Innocent+%C2%B7+Masked+Daniel+%C2%B7+Web+Design+%26+Digital+Solutions&descAlignY=62&descSize=18&descColor=FFFFFF&descAlign=50&fontAlign=50" width="100%" alt="MDTBMW — Daniel Innocent · Digital Solutions Expert"/>
 
 <br/>
 
 <!-- Dynamic Typing SVG (Light Yellow Theme) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1200&color=FFE873&center=true&vCenter=true&width=700&lines=Your+Vision%2C+my+Mission.;Ideation+%E2%86%92+Building+%E2%86%92+Operations+%E2%86%92+Growth;Digital+Products+%C2%B7+Systems+%C2%B7+Experiences;HeyTek+Limited+%C2%B7+Global+Digital+Solutions" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1200&color=FFE873&center=true&vCenter=true&width=700&lines=Your+Vision%2C+my+Mission.;Ideation+%E2%86%92+Building+%E2%86%92+Operations+%E2%86%92+Growth;Web+Design+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Firebase;Digital+Products+%C2%B7+Systems+%C2%B7+Experiences;HeyTek+Limited+%C2%B7+Global+Digital+Solutions" alt="Typing Animation"/>
 
 <br/><br/>
 
@@ -80,6 +80,48 @@
     <img alt="What I Do - Engineering &amp; Strategic Domains" src="what_i_do_dark.svg?v=1" width="100%" />
   </picture>
 </div>
+
+<br/>
+
+---
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--            WEB DESIGN & DIGITAL SOLUTIONS PORTFOLIO        -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+
+<h2 id="web-design-and-digital-solutions"><code>WEB DESIGN &amp; DIGITAL SOLUTIONS</code></h2>
+
+I design, build, test and deploy **custom websites and digital products** for businesses and organizations. My work covers both sides of delivery: the visual experience people interact with and the operational systems that make it work.
+
+| Web design & creative delivery | Digital products & application delivery |
+| :--- | :--- |
+| Responsive business websites, WordPress customization, product interfaces, UI/UX, brand systems, design-to-development | Custom web apps, admin dashboards, authentication, role-based workflows, API integrations, databases, deployment |
+| **Design tools:** Figma, CorelDRAW, Adobe Creative Cloud, prototyping and flowcharts | **Build tools:** React, Next.js, TypeScript/JavaScript, Firebase, Three.js/WebGL, AI-assisted development |
+
+**How I work:** Discovery → requirements and scope → UX flows and prototypes → implementation → testing and debugging → deployment. I often use AI coding assistants in implementation while owning product direction, integration, verification and delivery.
+
+<h3><code>SELECTED PROJECTS</code></h3>
+
+**[LvnChess](https://lvnchess.com) — Interactive 3D chess application**  
+A browser-based chess experience combining a React/Next.js interface with Three.js/WebGL visuals, gameplay systems, animated characters and automated regression checks. **Initial build: about two weeks, independently delivered**.
+
+**[Potunity](https://potunity.com) — Full-stack opportunities platform**  
+A React, TypeScript and Firebase platform designed around jobseeker, employer and administration workflows, including onboarding, authentication and application management. **Initial build: about one month, independently delivered**.
+
+**ESDispatch — Dispatch operations and delivery application**  
+Designed and built an administrator control centre, a role-based mobile experience for customers and riders, authentication, live logistics workflows and a public-facing landing page. **Initial development: July–September, three months, independently delivered**, with continued involvement thereafter.
+
+**Ugbekun School Management — Education operations platform**  
+Built school administration workflows around student records, grades, tuition and operational management. **Initial build: about one month**.
+
+**Web design & client websites — WordPress through custom React builds**  
+Design and delivery experience dating back to **2016**, beginning with Blogger/Blogspot customization, moving into WordPress client websites, then custom websites and applications. Work includes discovery, visual design, responsive builds, ongoing customization and deployment.
+
+> Client source repositories are not automatically public. Selected work can be demonstrated through product walkthroughs, screenshots, approved case studies and technical discussion without exposing client-owned code.
+
+**[Explore my portfolio](https://mdtbmw.com)** · **[Contact me about a project](mailto:infotbyo@gmail.com)**
 
 <br/>
 
