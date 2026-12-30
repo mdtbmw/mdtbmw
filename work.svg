@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="Selected shipped work: LvnChess, iBOGin, ESDispatch, Potunity, Crownry and Tiny Wheels, mdtbmw.com">
+  <rect width="1200" height="540" fill="#111212"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="40" y="40" width="360" height="220" fill="#EEE2B2"/>
+    <rect x="64" y="64" width="48" height="8" fill="#F5C518"/>
+    <text x="64" y="128" font-size="40" font-weight="700" fill="#111212">LvnChess</text>
+    <text x="64" y="168" font-size="20" fill="#111212">Living chess, browser + Android</text>
+    <text x="64" y="222" font-size="18" font-weight="700" fill="#111212">lvnchess.com</text>
+    <rect x="420" y="40" width="360" height="220" fill="#EEE2B2"/>
+    <rect x="444" y="64" width="48" height="8" fill="#F5C518"/>
+    <text x="444" y="128" font-size="40" font-weight="700" fill="#111212">iBOGin</text>
+    <text x="444" y="168" font-size="20" fill="#111212">Voice-first assistant</text>
+    <text x="444" y="222" font-size="18" font-weight="700" fill="#111212">ibogin.com</text>
+    <rect x="800" y="40" width="360" height="220" fill="#EEE2B2"/>
+    <rect x="824" y="64" width="48" height="8" fill="#F5C518"/>
+    <text x="824" y="128" font-size="40" font-weight="700" fill="#111212">ESDispatch</text>
+    <text x="824" y="168" font-size="20" fill="#111212">Dispatch and GPS fleet tracking</text>
+    <text x="824" y="222" font-size="18" font-weight="700" fill="#111212">Customer + rider Android apps</text>
+    <rect x="40" y="280" width="360" height="220" fill="#EEE2B2"/>
+    <rect x="64" y="304" width="48" height="8" fill="#F5C518"/>
+    <text x="64" y="368" font-size="40" font-weight="700" fill="#111212">Potunity</text>
+    <text x="64" y="408" font-size="20" fill="#111212">Opportunities platform</text>
+    <text x="64" y="462" font-size="18" font-weight="700" fill="#111212">potunity.com</text>
+    <rect x="420" y="280" width="360" height="220" fill="#EEE2B2"/>
+    <rect x="444" y="304" width="48" height="8" fill="#F5C518"/>
+    <text x="444" y="368" font-size="28" font-weight="700" fill="#111212">Crownry · Tiny Wheels</text>
+    <text x="444" y="408" font-size="20" fill="#111212">Android games</text>
+    <text x="444" y="462" font-size="18" font-weight="700" fill="#111212">Live on Google Play</text>
+    <rect x="800" y="280" width="360" height="220" fill="#F5C518"/>
+    <rect x="824" y="304" width="48" height="8" fill="#111212"/>
+    <text x="824" y="368" font-size="40" font-weight="700" fill="#111212">mdtbmw.com</text>
+    <text x="824" y="408" font-size="20" fill="#111212">Portfolio and certificates</text>
+    <text x="824" y="462" font-size="18" font-weight="700" fill="#111212">View the proof</text>
+  </g>
+</svg>
