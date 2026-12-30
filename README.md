@@ -31,12 +31,12 @@ Selected credentials — twenty in total, listed in full at [mdtbmw.com/certific
 
 | Certificate | Issuer | Date | Verify |
 | --- | --- | --- | --- |
-| CS50's Introduction to Computer Science — 11/11 weeks, final project passed | HarvardX | Nov 2026 | [Verify](https://cs50.harvard.edu/certificates/3f9c1e62-7a4b-4d8e-9b1a-6e5d2c8f7a90) |
-| Fundamentals of Digital Marketing — Completion ID 491043946 | Google Skillshop | Dec 2026 | [Verify](https://skillshop.exceedlms.com/student/award/491043946) |
-| Principles of UX Review and Enhancement | IBM SkillsBuild | Dec 2026 | [Verify](https://www.credly.com/badges/ibm-ux-review-enhancement) |
-| Enterprise Design Thinking Practitioner | IBM | Nov 2026 | [Verify](https://www.credly.com/badges/ibm-enterprise-design-thinking-practitioner) |
-| UI/UX for Beginners — Certificate 11088715 | Simplilearn SkillUP | Nov 2026 | [Verify](https://simpli-web.app.link/e/11088715) |
-| Website UI/UX Designing using ChatGPT — Certificate 11088921 | Simplilearn SkillUP | Nov 2026 | [Verify](https://simpli-web.app.link/e/11088921) |
+| CS50's Introduction to Computer Science — 11/11 weeks, final project passed | HarvardX | Nov 2026 | [Verify](https://cs50.harvard.edu/certificates/9fa246f3-3f1f-4d71-8e72-c640c0b99669) |
+| Fundamentals of Digital Marketing — Completion ID 491043946 | Google Skillshop | Dec 2026 | [Verify](https://skillshop.exceedlms.com/student/award/KkN2KgQ8oqr5KGWxe91ajxXf) |
+| Principles of UX Review and Enhancement | IBM SkillsBuild | Dec 2026 | [Verify](https://www.credly.com/earner/earned/badge/d7452f18-e3d2-4e9b-8706-6a84c74d168e) |
+| Enterprise Design Thinking Practitioner | IBM | Nov 2026 | [Verify](https://www.credly.com/badges/ba861114-97e9-4476-ae49-d233c59f88ae) |
+| UI/UX for Beginners — Certificate 11088715 | Simplilearn SkillUP | Nov 2026 | — |
+| Website UI/UX Designing using ChatGPT — Certificate 11088921 | Simplilearn SkillUP | Nov 2026 | — |
 
 ## What I do
 
