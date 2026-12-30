@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Daniel Innocent, MDTBMW. Digital solutions builder. Your vision, my mission.">
+  <rect width="1200" height="380" fill="#EEE2B2"/>
+  <rect x="0" y="0" width="1200" height="14" fill="#111212"/>
+  <rect x="64" y="64" width="72" height="10" fill="#F5C518"/>
+  <text x="64" y="118" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="6" fill="#111212">MDTBMW</text>
+  <text x="60" y="198" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="700" fill="#111212">Daniel Innocent</text>
+  <text x="64" y="252" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#111212">Digital solutions builder. Your vision, my mission.</text>
+  <line x1="64" y1="292" x2="1136" y2="292" stroke="#111212" stroke-width="2"/>
+  <text x="64" y="334" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111212">10 years building digital products</text>
+  <text x="560" y="334" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#111212">Founder, HeyTek Global Limited</text>
+  <text x="1136" y="334" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111212">mdtbmw.com</text>
+</svg>
