@@ -1,6 +1,6 @@
 # Daniel Innocent — MDTBMW
 
-Product designer and developer with 10 years building websites, apps, games and business systems. Founder of HeyTek Global Limited, Benin City, Nigeria.
+Product designer and developer with 10 years building websites, apps, games and business systems. Founder of HeyTek Global Limited.
 
 ## Selected shipped work
 
